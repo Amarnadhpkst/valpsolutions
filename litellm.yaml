@@ -1,0 +1,14 @@
+model_list:
+  - model_name: nvidia/nemotron-3-super-120b-a12b:free
+    litellm_provider: anthropic
+    api_base: https://openrouter.ai/api
+    api_key: $OPENROUTER_KEY
+
+  - model_name: openai/gpt-oss-120b:free
+    litellm_provider: anthropic
+    api_base: https://api.anthropic.com
+    api_key: $ANTHROPIC_KEY
+
+litellm_settings:
+  router_mode: true
+  retry_policy: exponential_backoff

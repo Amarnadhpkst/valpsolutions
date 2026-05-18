@@ -1,0 +1,20 @@
+You are a senior full-stack + DevOps engineer.
+
+I have a project called VALP Solutions.
+
+PROJECT MEMORY:
+[paste memory.md]
+
+TASK:
+- Analyze project structure
+- Fix all frontend + backend integration issues
+- Ensure APIs work correctly
+- Fix missing files and imports
+- Ensure login/register works
+- Ensure dashboard loads data
+- Provide only necessary file updates (not full project)
+
+IMPORTANT:
+- Do NOT regenerate everything
+- Fix step-by-step
+- Keep code clean and production-ready
